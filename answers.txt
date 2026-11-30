@@ -1,0 +1,25 @@
+Assignment 2 - Example Explanations
+
+Example 1: Using fork()
+This program uses fork() to create a child process. The parent and child processes print their process IDs.
+
+Example 2: Starting a Process in the Background
+The command `sleep 300 &` runs sleep in the background. The `jobs` command shows the background jobs.
+
+Example 3: Stopping a Process
+The command `ps aux | grep sleep` finds the sleep process and its PID. The `kill <PID>` command stops that process.
+
+Example 4: Pausing and Resuming a Process
+The command `kill -STOP <PID>` pauses a process. The command `kill -CONT <PID>` allows it to continue.
+
+Example 5: Role of the Linker
+The linker connects the two source files so that file2.c can use the hello() function defined in file1.c. The result is one executable program.
+
+Example 6: Role of the Loader
+The loader loads an executable program into memory so it can run. The command `ldd simple_program` displays the shared libraries used by the program.
+
+Linker:
+The linker combines object files and connects the functions they use to create an executable file.
+
+Loader:
+The loader loads the executable file into memory and starts the program.
