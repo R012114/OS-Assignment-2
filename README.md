@@ -1,18 +1,25 @@
 
-CSE233 - Assignment 2
+CSE233 - Assignment 2 
+
 Basic Forks and C Style Development
+
 Project Description
+
 This project demonstrates basic process management in Linux using C programming. It covers process creation, background processes, stopping and resuming processes, linking multiple C files, and loading shared libraries.
+
 Requirements
 GCC Compiler
 Linux / Ubuntu
 ldd command
+
 Project Contents
+
 process_creation.c: Creates a child process using fork().
 file1.c and file2.c: Demonstrate linking multiple C files.
 simple_program.c: Demonstrates a simple C program and dynamic libraries.
 Makefile: Compiles the project programs.
 answers.txt: Contains explanations of the code examples, linker, and loader.
+
 How to Compile and Run
 Compile all programs:
 make
